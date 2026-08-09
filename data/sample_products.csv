@@ -1,0 +1,9 @@
+product_id,name,price,stock
+P001,Rice (5kg),500.0,50
+P002,Milk (1L),60.0,100
+P003,Bread (400g),45.0,80
+P004,Biscuit Pack,30.0,120
+P005,Sugar (1kg),50.0,60
+P006,Cooking Oil (1L),150.0,40
+P007,Coffee (200g),120.0,50
+P008,Soap Bar,40.0,150
