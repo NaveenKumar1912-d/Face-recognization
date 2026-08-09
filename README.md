@@ -358,6 +358,3 @@ python -m streamlit run app.py
 ```
 
 Application will automatically open in your default browser at `http://localhost:8501`.
-#   F a c e - r e c o g n i z a t i o n  
- #   F a c e - r e c o g n i z a t i o n  
- 
